@@ -45,6 +45,42 @@ $ npm run start:dev
 $ npm run start:prod
 ```
 
+# NestJS Auth JWT
+
+Authentication and authorization system built with NestJS and JWT.
+
+## Features
+- JWT-based authentication
+- Access token & refresh token implementation
+- Secure token rotation using refresh tokens
+- API rate limiting using NestJS Throttler
+- Security headers enabled with Helmet
+- Protected routes using Guards
+
+## Tech Stack
+- NestJS
+- TypeScript
+- JWT
+- Docker
+
+## Setup (Local)
+
+Install dependencies:
+npm install
+
+Run the application:
+npm run start:dev
+
+## Docker Setup
+
+### Prerequisites
+- Docker
+- Docker Compose
+
+### Build and run using Docker
+docker-compose up --build
+
+
 ## Run tests
 
 ```bash
